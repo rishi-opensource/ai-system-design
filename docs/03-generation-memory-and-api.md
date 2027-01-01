@@ -12,7 +12,7 @@ Every prompt is a **versioned YAML file** (e.g., `rag_answer.v1.yaml` → `rag_a
 
 ```mermaid
 flowchart LR
-    Docs[Top-k Passages] --> Fmt[Fence & Number<br/>[1] source — section]
+    Docs[Top-k Passages] --> Fmt["Fence & Number<br/>[1] source — section"]
     Hist[Summary + Recent Turns<br/>within token budget] --> P[YAML Prompt Template<br/>prompts/rag_answer.v4.yaml]
     Fmt --> P
     Q[Question] --> P
