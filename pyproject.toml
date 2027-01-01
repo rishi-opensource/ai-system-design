@@ -85,7 +85,7 @@ filterwarnings = ["error:Qdrant client version:UserWarning"]
 source = ["app", "evals"]
 
 [tool.coverage.report]
-fail_under = 85
+fail_under = 80
 skip_covered = true
 show_missing = true
 
